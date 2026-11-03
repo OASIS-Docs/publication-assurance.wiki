@@ -16,7 +16,7 @@ Every page here is generated from the markdown in the
 [publication-assurance repository](https://github.com/OASIS-Docs/publication-assurance), so it matches the
 current code on `main`.
 
-## Adopt the checks in a TC repository
+## Adoption in a TC repository
 
 - [Adoption guide](Adoption-guide): the three-step quick start, with the
   workflow file to copy.
@@ -25,7 +25,7 @@ current code on `main`.
   and [version pinning](Adoption-guide#version-pinning-and-upgrades).
 - [Local runs](Adoption-guide#local-runs): the same checks on your own machine.
 
-## Read a check result
+## Check results
 
 - [What a committee sees](Adoption-guide#what-a-committee-sees): the job
   summary, the pull request comment and the line annotations.
@@ -34,13 +34,13 @@ current code on `main`.
 - [Example Validation Report](Example-validation-report)
   from a live publication.
 
-## Fix a finding
+## Findings and fixes
 
 - [Worked examples](Worked-examples): recent findings, each with the
   message, what it meant and the fix at source.
 - [Troubleshooting](Adoption-guide#troubleshooting) for the workflow itself.
 
-## Look up a check or rule
+## Check and rule reference
 
 - [Check catalog](Check-catalog): every check, generated from the code.
 - [Policy authorities](Policy-authorities): the OASIS rule behind
@@ -50,7 +50,7 @@ current code on `main`.
 - [The checker](The-checker): what each check class covers,
   severities, and how a check is changed.
 
-## Convert and verify a document
+## Conversion and verification
 
 - [Convert and verify](Convert-and-verify): one workflow that converts,
   renders, verifies and checks a specification.
@@ -61,8 +61,8 @@ current code on `main`.
 
 ## Background
 
-- [Publication quality](Publication-quality): how OASIS validates and
-  audits a specification, in two layers.
+- [Publication quality](Publication-quality): validation and audit of a
+  specification, in two layers.
 - [Repository overview](Repository-overview) and the [changelog](Changelog).
 
 ---

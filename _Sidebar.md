@@ -6,31 +6,31 @@ Authored by Michael Coletta, Technical Advisor to OASIS Open.
 
 **[Home](Home)**
 
-**Adopt the checks**
+**Adoption**
 
 - [Adoption guide](Adoption-guide)
 - [Local runs](Adoption-guide#local-runs)
 
-**Read a check result**
+**Check results**
 
 - [What a committee sees](Adoption-guide#what-a-committee-sees)
 - [The Validation Report](Adoption-guide#the-validation-report)
 - [Example report](Example-validation-report)
 
-**Fix a finding**
+**Findings and fixes**
 
 - [Worked examples](Worked-examples)
 - [Troubleshooting](Adoption-guide#troubleshooting)
 
-**Look up a check or rule**
+**Check and rule reference**
 
 - [Check catalog](Check-catalog)
 - [Policy authorities](Policy-authorities)
 - [Source-text rules](Source-text-rules)
 - [The checker](The-checker)
-- [Regression corpus](Regression-corpus)
+- [Policy corpus](Policy-corpus)
 
-**Convert and verify a document**
+**Conversion and verification**
 
 - [Convert and verify](Convert-and-verify)
 - [Markdown edition](Markdown-edition)
@@ -39,10 +39,10 @@ Authored by Michael Coletta, Technical Advisor to OASIS Open.
 - [Verifying a conversion](Verifying-a-conversion)
 - [DocBook to Markdown](DocBook-to-Markdown-converter)
 
-**Reference**
+**Background**
 
 - [Publication quality](Publication-quality)
 - [Repository overview](Repository-overview)
-- [Harvesting check records](Harvesting-check-records)
+- [Learning from check records](Learning-from-check-records)
 - [Architecture diagrams](Architecture-diagrams)
 - [Changelog](Changelog)
