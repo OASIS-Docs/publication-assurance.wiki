@@ -122,7 +122,7 @@ inventory against the code) cover six areas:
   cited-but-missing files, link-target mismatches, double-slash paths,
   dead `lists.oasis-open.org` addresses
 - **Content residue**: editor placeholders, stale headers, working titles,
-  URLs that pandoc autolinking runs into
+  bare URLs that pandoc turns into links on its own
 - **Rendering and sync**: PDF-vs-source sync, embedded fonts vs the
   package's own stylesheet, printed body text size vs the declared size, image
   policy and figure width, page numbers in the PDF's contents, code blocks
